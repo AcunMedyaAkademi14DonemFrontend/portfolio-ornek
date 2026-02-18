@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Montserrat;
+}
+
+.container {
+  max-width: 1110px;
+  margin-inline: auto;
+}
+
+/* header start */
+
+.header-content {
+  padding-block: 120px;
+}
+
+/* Nesting Sunum -> Serra */
+
+.header-content h3 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.header-content p {
+  font-size: 60px;
+  font-weight: semi-bold;
+  margin-bottom: 40px;
+}
+
+.social-media-icon {
+  display: flex;
+  gap: 32px;
+}
+
+/* header end */
+
+/* project content start */
+
+.project-content {
+  padding-block: 122px;
+}
+
+.project-content h2 {
+  margin-bottom: 40px;
+}
+
+.projects {
+  display: flex;
+  gap: 80px;
+  flex-direction: column;
+}
+
+.project {
+  padding: 24px;
+  border: 1px solid #c4c4c4;
+  border-radius: 12px;
+}
+
+.project img {
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+.project h3 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.project p {
+  max-width: 570px;
+  font-size: 12px;
+  margin-bottom: 64px;
+}
+
+.project a {
+  color: black;
+  text-decoration: none;
+}
+
+/* project content end */
